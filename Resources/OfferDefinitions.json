@@ -1,0 +1,43 @@
+[
+  {
+    "id": "slot_internet_1",
+    "taskCategory": "ネット回線",
+    "label": "スポンサー",
+    "disclosureText": "申込により当アプリが紹介料を受け取る場合があります",
+    "offers": [
+      {
+        "id": "offer_flets",
+        "providerName": "フレッツ光",
+        "summary": "戸建て・マンション向けの定番光回線",
+        "benefit": "工事費サポートキャンペーンあり",
+        "ctaLabel": "外部サイトへ",
+        "destinationURL": "https://flets.com/"
+      },
+      {
+        "id": "offer_au_hikari",
+        "providerName": "auひかり",
+        "summary": "auユーザー向けのセット割が強み",
+        "benefit": "他社解約金の還元対象プランあり",
+        "ctaLabel": "外部サイトへ",
+        "destinationURL": "https://www.au.com/internet/"
+      },
+      {
+        "id": "offer_nuro",
+        "providerName": "NURO 光",
+        "summary": "高速通信プランを重視したい方向け",
+        "benefit": "キャッシュバック特典がある場合あり",
+        "ctaLabel": "外部サイトへ",
+        "destinationURL": "https://www.nuro.jp/hikari/"
+      },
+      {
+        "id": "offer_softbank_hikari",
+        "providerName": "SoftBank 光",
+        "summary": "SoftBank / Y!mobile利用者向け",
+        "benefit": "スマホセット割の適用可否を確認",
+        "ctaLabel": "外部サイトへ",
+        "destinationURL": "https://www.softbank.jp/internet/"
+      }
+    ]
+  }
+]
+

@@ -1,0 +1,478 @@
+[
+  {
+    "id": "admin_tenshutsu",
+    "category": "行政手続",
+    "title": "転出届を提出する",
+    "subtitle": "旧住所の役所で手続き。引っ越し14日前から受付",
+    "dueOffsetDays": -14,
+    "estimatedMinutes": 30,
+    "requiredDocuments": ["本人確認書類", "印鑑", "マイナンバーカード（あれば）"],
+    "officialLinks": [
+      {
+        "id": "link_mynaportal",
+        "label": "マイナポータル（オンライン転出届）",
+        "url": "https://myna.go.jp/",
+        "isGovernment": true
+      }
+    ],
+    "conditions": {
+      "sameMunicipality": false
+    },
+    "notes": ""
+  },
+  {
+    "id": "admin_tennyu",
+    "category": "行政手続",
+    "title": "転入届を提出する",
+    "subtitle": "引っ越し後14日以内に新住所の役所で手続き",
+    "dueOffsetDays": 14,
+    "estimatedMinutes": 30,
+    "requiredDocuments": ["転出証明書", "本人確認書類", "マイナンバーカード"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "admin_tenkyo",
+    "category": "行政手続",
+    "title": "転居届を提出する",
+    "subtitle": "同一市区町村内の引っ越し時に必要",
+    "dueOffsetDays": 14,
+    "estimatedMinutes": 25,
+    "requiredDocuments": ["本人確認書類", "マイナンバーカード"],
+    "officialLinks": [],
+    "conditions": {
+      "samePrefecture": true,
+      "sameMunicipality": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "admin_mynumber",
+    "category": "行政手続",
+    "title": "マイナンバーカードの住所変更",
+    "subtitle": "転入・転居届と同時手続きがスムーズ",
+    "dueOffsetDays": 14,
+    "estimatedMinutes": 15,
+    "requiredDocuments": ["マイナンバーカード", "暗証番号"],
+    "officialLinks": [
+      {
+        "id": "link_kojin_card",
+        "label": "マイナンバーカード総合サイト",
+        "url": "https://www.kojinbango-card.go.jp/",
+        "isGovernment": true
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "admin_kokuho_loss",
+    "category": "行政手続",
+    "title": "国民健康保険の資格喪失届",
+    "subtitle": "旧住所側の役所で手続き",
+    "dueOffsetDays": 1,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["保険証", "本人確認書類"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "admin_kokuho_join",
+    "category": "行政手続",
+    "title": "国民健康保険の加入届",
+    "subtitle": "新住所側の役所で14日以内に手続き",
+    "dueOffsetDays": 14,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["資格喪失証明書", "本人確認書類"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "admin_pension",
+    "category": "行政手続",
+    "title": "国民年金の住所変更",
+    "subtitle": "第1号被保険者は住所変更手続きを確認",
+    "dueOffsetDays": 14,
+    "estimatedMinutes": 15,
+    "requiredDocuments": ["基礎年金番号通知書", "本人確認書類"],
+    "officialLinks": [
+      {
+        "id": "link_nenkin",
+        "label": "日本年金機構",
+        "url": "https://www.nenkin.go.jp/",
+        "isGovernment": true
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "admin_inkan",
+    "category": "行政手続",
+    "title": "印鑑登録の廃止・再登録",
+    "subtitle": "自治体をまたぐ場合は再登録が必要",
+    "dueOffsetDays": 10,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["登録印", "本人確認書類"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "admin_jidoteate",
+    "category": "行政手続",
+    "title": "児童手当の認定請求",
+    "subtitle": "転入先で忘れずに手続き",
+    "dueOffsetDays": 15,
+    "estimatedMinutes": 25,
+    "requiredDocuments": ["請求者名義口座", "健康保険証", "本人確認書類"],
+    "officialLinks": [],
+    "conditions": {
+      "allowedHouseholdTypes": ["家族"]
+    },
+    "notes": ""
+  },
+  {
+    "id": "postal_forward",
+    "category": "郵便・転送",
+    "title": "郵便局の転居届を出す",
+    "subtitle": "e転居または窓口で提出",
+    "dueOffsetDays": -7,
+    "estimatedMinutes": 15,
+    "requiredDocuments": ["本人確認書類"],
+    "officialLinks": [
+      {
+        "id": "link_epost",
+        "label": "日本郵便 e転居",
+        "url": "https://welcometown.post.japanpost.jp/etn/",
+        "isGovernment": false
+      }
+    ],
+    "notes": ""
+  },
+  {
+    "id": "postal_mail_service",
+    "category": "郵便・転送",
+    "title": "宅配ボックス/メール便の転送設定",
+    "subtitle": "民間配送サービスの住所設定も確認",
+    "dueOffsetDays": -3,
+    "estimatedMinutes": 10,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "utility_old_electricity",
+    "category": "電気・ガス・水道",
+    "title": "旧居の電気を解約連絡",
+    "subtitle": "最終利用日を指定して停止",
+    "dueOffsetDays": -10,
+    "estimatedMinutes": 10,
+    "requiredDocuments": ["契約番号（わかれば）"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "utility_new_electricity",
+    "category": "電気・ガス・水道",
+    "title": "新居の電気を開通連絡",
+    "subtitle": "入居日から使えるよう手配",
+    "dueOffsetDays": -10,
+    "estimatedMinutes": 10,
+    "requiredDocuments": ["新住所", "使用開始日"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "utility_old_gas",
+    "category": "電気・ガス・水道",
+    "title": "旧居のガス閉栓連絡",
+    "subtitle": "立ち会い要否を確認",
+    "dueOffsetDays": -10,
+    "estimatedMinutes": 10,
+    "requiredDocuments": ["契約番号（わかれば）"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "utility_new_gas",
+    "category": "電気・ガス・水道",
+    "title": "新居のガス開栓予約",
+    "subtitle": "立ち会い日時を予約",
+    "dueOffsetDays": -7,
+    "estimatedMinutes": 15,
+    "requiredDocuments": ["新住所", "連絡先"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "utility_old_water",
+    "category": "電気・ガス・水道",
+    "title": "旧居の水道使用中止連絡",
+    "subtitle": "停止日を指定して手続き",
+    "dueOffsetDays": -7,
+    "estimatedMinutes": 8,
+    "requiredDocuments": ["お客様番号（わかれば）"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "utility_new_water",
+    "category": "電気・ガス・水道",
+    "title": "新居の水道使用開始連絡",
+    "subtitle": "入居日に合わせて開始",
+    "dueOffsetDays": -7,
+    "estimatedMinutes": 8,
+    "requiredDocuments": ["新住所", "使用開始日"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "internet_close",
+    "category": "ネット回線",
+    "title": "旧居のネット回線を解約/移転手続き",
+    "subtitle": "違約金や撤去工事の有無を確認",
+    "dueOffsetDays": -21,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["契約者情報", "契約ID"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "internet_new",
+    "category": "ネット回線",
+    "title": "新居のネット回線を手配する",
+    "subtitle": "開通希望日から逆算して申込",
+    "dueOffsetDays": -30,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["新住所", "利用開始希望日"],
+    "officialLinks": [],
+    "hasOfferSlot": true,
+    "notes": ""
+  },
+  {
+    "id": "vehicle_parking_certificate",
+    "category": "車・バイク",
+    "title": "車庫証明を取得する",
+    "subtitle": "新住所管轄の警察署で手続き",
+    "dueOffsetDays": -14,
+    "estimatedMinutes": 40,
+    "requiredDocuments": ["保管場所使用承諾証明書", "車両情報"],
+    "officialLinks": [],
+    "conditions": {
+      "requiresVehicle": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "vehicle_shaken_address",
+    "category": "車・バイク",
+    "title": "車検証の住所変更",
+    "subtitle": "運輸支局で手続き",
+    "dueOffsetDays": 15,
+    "estimatedMinutes": 45,
+    "requiredDocuments": ["車検証", "住民票", "車庫証明"],
+    "officialLinks": [
+      {
+        "id": "link_mlit",
+        "label": "国土交通省 自動車手続",
+        "url": "https://www.mlit.go.jp/jidosha/",
+        "isGovernment": true
+      }
+    ],
+    "conditions": {
+      "requiresVehicle": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "vehicle_insurance_address",
+    "category": "車・バイク",
+    "title": "自動車保険の住所変更",
+    "subtitle": "任意保険・自賠責の連絡先を更新",
+    "dueOffsetDays": 7,
+    "estimatedMinutes": 15,
+    "requiredDocuments": ["保険証券番号"],
+    "officialLinks": [],
+    "conditions": {
+      "requiresVehicle": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "vehicle_license_address",
+    "category": "車・バイク",
+    "title": "運転免許証の住所変更",
+    "subtitle": "警察署または免許センターで手続き",
+    "dueOffsetDays": 14,
+    "estimatedMinutes": 30,
+    "requiredDocuments": ["住民票", "本人確認書類", "免許証"],
+    "officialLinks": [],
+    "conditions": {
+      "requiresVehicle": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "bike_address",
+    "category": "車・バイク",
+    "title": "バイクの住所変更",
+    "subtitle": "排気量により手続き先が異なる点に注意",
+    "dueOffsetDays": 15,
+    "estimatedMinutes": 35,
+    "requiredDocuments": ["標識交付証明書または軽自動車届出済証", "本人確認書類"],
+    "officialLinks": [],
+    "conditions": {
+      "requiresBike": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "pet_dog_registration",
+    "category": "ペット関連",
+    "title": "犬の畜犬登録変更届",
+    "subtitle": "犬の場合は法的に必要",
+    "dueOffsetDays": 30,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["鑑札", "狂犬病予防注射済票"],
+    "officialLinks": [],
+    "conditions": {
+      "requiresPet": true,
+      "requiresDog": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "pet_clinic",
+    "category": "ペット関連",
+    "title": "かかりつけ動物病院の変更",
+    "subtitle": "新居近くの病院を調べておく",
+    "dueOffsetDays": 5,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["ワクチン記録"],
+    "officialLinks": [],
+    "conditions": {
+      "requiresPet": true
+    },
+    "notes": ""
+  },
+  {
+    "id": "private_bank",
+    "category": "民間住所変更",
+    "title": "銀行口座の住所変更",
+    "subtitle": "メイン口座から優先して更新",
+    "dueOffsetDays": 7,
+    "estimatedMinutes": 20,
+    "requiredDocuments": ["本人確認書類", "通帳またはアプリ情報"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "private_credit",
+    "category": "民間住所変更",
+    "title": "クレジットカードの住所変更",
+    "subtitle": "請求書送付先を新住所に更新",
+    "dueOffsetDays": 7,
+    "estimatedMinutes": 10,
+    "requiredDocuments": ["カード情報"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "private_insurance",
+    "category": "民間住所変更",
+    "title": "保険の住所変更",
+    "subtitle": "生命・医療保険の契約情報を更新",
+    "dueOffsetDays": 10,
+    "estimatedMinutes": 15,
+    "requiredDocuments": ["証券番号"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "private_mobile",
+    "category": "民間住所変更",
+    "title": "携帯電話の住所変更",
+    "subtitle": "キャリアの会員ページで変更",
+    "dueOffsetDays": 5,
+    "estimatedMinutes": 8,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "private_subscriptions",
+    "category": "民間住所変更",
+    "title": "サブスクリプションの住所変更",
+    "subtitle": "配送を伴うサービスを優先",
+    "dueOffsetDays": 7,
+    "estimatedMinutes": 20,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "private_employer",
+    "category": "民間住所変更",
+    "title": "勤務先への住所変更届",
+    "subtitle": "通勤手当・税関連のため早めに提出",
+    "dueOffsetDays": 3,
+    "estimatedMinutes": 10,
+    "requiredDocuments": ["新住所情報", "交通費申請情報"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "day_cleaning",
+    "category": "引っ越し当日",
+    "title": "旧居の最終掃除",
+    "subtitle": "退去チェック前に水回りと床を確認",
+    "dueOffsetDays": 0,
+    "estimatedMinutes": 40,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "day_meter",
+    "category": "引っ越し当日",
+    "title": "ガス・電気メーター最終確認",
+    "subtitle": "使用停止の連絡内容と差異がないか確認",
+    "dueOffsetDays": 0,
+    "estimatedMinutes": 10,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "day_key_return",
+    "category": "引っ越し当日",
+    "title": "鍵の返却",
+    "subtitle": "賃貸契約の場合は管理会社へ返却",
+    "dueOffsetDays": 0,
+    "estimatedMinutes": 10,
+    "requiredDocuments": ["鍵一式"],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "day_unload",
+    "category": "引っ越し当日",
+    "title": "新居の搬入確認",
+    "subtitle": "破損・不足がないかその場で確認",
+    "dueOffsetDays": 0,
+    "estimatedMinutes": 30,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  },
+  {
+    "id": "day_lifeline_check",
+    "category": "引っ越し当日",
+    "title": "ライフラインの動作確認",
+    "subtitle": "電気・ガス・水道・ネットを順に確認",
+    "dueOffsetDays": 0,
+    "estimatedMinutes": 20,
+    "requiredDocuments": [],
+    "officialLinks": [],
+    "notes": ""
+  }
+]
+
